@@ -1,0 +1,69 @@
+{
+    "seed": 2026,
+    "sampling_method": "Latin hypercube sampling",
+    "continuous_ranges": {
+        "radius_1_mm": [
+            20.0,
+            70.0
+        ],
+        "radius_2_mm": [
+            20.0,
+            70.0
+        ],
+        "half_width_mm": [
+            2.0,
+            4.5
+        ],
+        "stenosis_position": [
+            0.2,
+            0.75
+        ],
+        "stenosis_severity": [
+            0.2,
+            0.7
+        ],
+        "noise_severity": [
+            0.0,
+            1.0
+        ],
+        "flow_speed": [
+            0.05,
+            0.4
+        ],
+        "drag_coefficient": [
+            0.5,
+            2.0
+        ]
+    },
+    "split_design": {
+        "train": {
+            "n": 30,
+            "stenosis": 9,
+            "mirrored": 15
+        },
+        "validation": {
+            "n": 10,
+            "stenosis": 3,
+            "mirrored": 5
+        },
+        "holdout": {
+            "n": 10,
+            "stenosis": 3,
+            "mirrored": 5
+        }
+    },
+    "stenosis_length_m": 0.02,
+    "target_fraction": 0.85,
+    "max_force_N_per_axis": 0.001,
+    "noise_rule": {
+        "position_mm": [
+            0.02,
+            0.2
+        ],
+        "velocity_m_s": [
+            0.002,
+            0.02
+        ],
+        "linked_by": "noise_severity"
+    }
+}
